@@ -1,0 +1,122 @@
+[
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_C.rsp -g -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\glad.c.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\OpenGL.SharedModule\\src\\glad.c",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/OpenGL.SharedModule/src/glad.c",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/glad.c.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\stb_image.cpp.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\OpenGL.SharedModule\\src\\stb_image.cpp",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/OpenGL.SharedModule/src/stb_image.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/stb_image.cpp.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\imgui\\imgui.cpp.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\OpenGL.SharedModule\\src\\imgui\\imgui.cpp",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/OpenGL.SharedModule/src/imgui/imgui.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/imgui/imgui.cpp.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\imgui\\imgui_demo.cpp.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\OpenGL.SharedModule\\src\\imgui\\imgui_demo.cpp",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/OpenGL.SharedModule/src/imgui/imgui_demo.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/imgui/imgui_demo.cpp.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\imgui\\imgui_draw.cpp.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\OpenGL.SharedModule\\src\\imgui\\imgui_draw.cpp",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/OpenGL.SharedModule/src/imgui/imgui_draw.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/imgui/imgui_draw.cpp.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\imgui\\imgui_impl_glfw.cpp.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\OpenGL.SharedModule\\src\\imgui\\imgui_impl_glfw.cpp",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/OpenGL.SharedModule/src/imgui/imgui_impl_glfw.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/imgui/imgui_impl_glfw.cpp.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\imgui\\imgui_impl_opengl3.cpp.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\OpenGL.SharedModule\\src\\imgui\\imgui_impl_opengl3.cpp",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/OpenGL.SharedModule/src/imgui/imgui_impl_opengl3.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/imgui/imgui_impl_opengl3.cpp.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\imgui\\imgui_stdlib.cpp.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\OpenGL.SharedModule\\src\\imgui\\imgui_stdlib.cpp",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/OpenGL.SharedModule/src/imgui/imgui_stdlib.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/imgui/imgui_stdlib.cpp.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\imgui\\imgui_tables.cpp.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\OpenGL.SharedModule\\src\\imgui\\imgui_tables.cpp",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/OpenGL.SharedModule/src/imgui/imgui_tables.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/imgui/imgui_tables.cpp.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\imgui\\imgui_widgets.cpp.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\OpenGL.SharedModule\\src\\imgui\\imgui_widgets.cpp",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/OpenGL.SharedModule/src/imgui/imgui_widgets.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/imgui/imgui_widgets.cpp.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\implementation\\Drawer.cpp.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\OpenGL.SharedModule\\src\\implementation\\Drawer.cpp",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/OpenGL.SharedModule/src/implementation/Drawer.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/implementation/Drawer.cpp.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\implementation\\OpenGlShape.cpp.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\OpenGL.SharedModule\\src\\implementation\\OpenGlShape.cpp",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/OpenGL.SharedModule/src/implementation/OpenGlShape.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/implementation/OpenGlShape.cpp.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\implementation\\SharedModule.cpp.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\OpenGL.SharedModule\\src\\implementation\\SharedModule.cpp",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/OpenGL.SharedModule/src/implementation/SharedModule.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/implementation/SharedModule.cpp.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -x c++ -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\abstraction\\OpenGlShape.hpp.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\OpenGL.SharedModule\\src\\abstraction\\OpenGlShape.hpp",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/OpenGL.SharedModule/src/abstraction/OpenGlShape.hpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/abstraction/OpenGlShape.hpp.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -x c++ -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\abstraction\\Drawer.hpp.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\OpenGL.SharedModule\\src\\abstraction\\Drawer.hpp",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/OpenGL.SharedModule/src/abstraction/Drawer.hpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/abstraction/Drawer.hpp.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -x c++ -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\abstraction\\SharedModule.hpp.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\OpenGL.SharedModule\\src\\abstraction\\SharedModule.hpp",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/OpenGL.SharedModule/src/abstraction/SharedModule.hpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/abstraction/SharedModule.hpp.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\HWMain.cpp.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\GLProject\\HWMain.cpp",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/GLProject/HWMain.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/HWMain.cpp.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\tools\\Mesh3D.cpp.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\GLProject\\tools\\Mesh3D.cpp",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/GLProject/tools/Mesh3D.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/tools/Mesh3D.cpp.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\tools\\Polygon.cpp.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\GLProject\\tools\\Polygon.cpp",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/GLProject/tools/Polygon.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/tools/Polygon.cpp.obj"
+},
+{
+  "directory": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe  @CMakeFiles\\GLProject.dir\\includes_C.rsp -g -o CMakeFiles\\GLProject.dir\\OpenGL.SharedModule\\src\\glad.c.obj -c C:\\Users\\LEGION\\Desktop\\HW-HollowKnightCardsGame\\OpenGL.SharedModule\\src\\glad.c",
+  "file": "C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/OpenGL.SharedModule/src/glad.c",
+  "output": "CMakeFiles/GLProject.dir/OpenGL.SharedModule/src/glad.c.obj"
+}
+]

@@ -1,0 +1,4 @@
+C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build/CMakeFiles/OpenGL.SharedModule.dir
+C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build/CMakeFiles/GLProject.dir
+C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build/CMakeFiles/edit_cache.dir
+C:/Users/LEGION/Desktop/HW-HollowKnightCardsGame/build/CMakeFiles/rebuild_cache.dir
